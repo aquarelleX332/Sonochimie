@@ -9,11 +9,6 @@ res = run_GT(n_cyc = 2)  #exécution
 ```
 
 <hr>
-**Obtention de la contribution de toutes les espèces**
-```
- pgf_especes_collapse(res, especes = [1,2,4,3,5,6,7,8])
-
-<hr>
 
  
 Dans le REPL:  
@@ -24,10 +19,10 @@ dans le REPL Julia
 
 <hr>
 
-**Usages:**  
-Cette version permet d'utiliser les paquets Turtle (Chapitre 4), Plots (chapitres 13 et 19), DBM (chapitres 14 et 19) et Printf (chapitres 16 et 17).  
-
-This version allows you to use Turtle, Plots, DBM functions and the "@printf" macro to solve exercises and use the examples from the book.
+**Figure pour toutes les espèces:**  
+```
+ pgf_especes_collapse(res, especes = [1,2,4,3,5,6,7,8])
+ ```
 
 <hr>
 
