@@ -10,21 +10,7 @@ res = run_GT(n_cyc = 2)  #exécution
 
 <hr>
 
- 
-Dans le REPL:  
-`]`  
-`add https://github.com/aquarelleX332/ThinkJuliaFR.jl`  
-`using ThinkJuliaFR`
-dans le REPL Julia
 
-<hr>
-
-**Figure pour toutes les espèces:**  
-```
- pgf_especes_collapse(res, especes = [1,2,4,3,5,6,7,8])
- ```
-
-<hr>
 
 **Création des figures:**
 ```julia
@@ -41,7 +27,7 @@ pgf_esp_profils_3D(res, espece = :OH)\
 
 ```
 
-<hr>
-
-
-```
+<hr>**Figure pour toutes les espèces:**  
+```julia
+ pgf_especes_collapse(res, especes = [1,2,4,3,5,6,7,8])
+ ```
