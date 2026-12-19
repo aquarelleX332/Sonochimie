@@ -1,6 +1,6 @@
 # Sonochimie de bulle unique (SBSC)
 Calcul en **Julia** de la production d'espèces H(•), O(•), HO(•), HOO(•), H<sub>2</sub>, O<sub>2</sub>, H<sub>2</sub>O<sub>2</sub>, dans le cas d'une bulle d'Ar en lévitation dans de l'eau dans un champ acoustique résonant (f<sub>ac</sub>: 26.5 kHZ, P<sub>ac</sub>: 1.22 bar). Utilisation de l'équation de Gilmore (M < 1) + Tait  + transferts de masse et de chaleur + chimie de combustion ([U. Maas, J. Warnatz (1988)](https://academicweb.nd.edu/~powers/ame.60636/maas1988.pdf)). Étude du cas III de [B. D. Storey and A. J. Szeri (2000)](https://faculty.olin.edu/bstorey/pubs/prsa2000.pdf).\
-Travail en cours: exploration de l'espace {R<sub>0</sub>, P<sub>ac</sub>}. Détermination des mécanismes contribuant à l'émission sonoluminescente: SBSL _versus_ MBSL.
+Travail en cours: exploration de l'espace des phases {R<sub>0</sub>, P<sub>ac</sub>}. Détermination des mécanismes contribuant à l'émission sonoluminescente: SBSL _versus_ MBSL.
 
 <hr>
 
@@ -28,7 +28,7 @@ pgf_esp_profils_3D(res, espece = :OH)
 
 <hr>
 
- **Figure pour HOO(•) et H202:**
+ **Figure pour HOO(•) et H<sub>2</sub>0<sub>2</sub>:**
 ```julia
  pgf_especes_collapse(res, especes = [1,2,4,3,5,6,7,8])
  
