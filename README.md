@@ -3,6 +3,7 @@ Calcul de la production d'espèces H(•), O(•), OH(•), HOO(•), H202, dans
 Travail en cours: exploration de l'espace {R_0, P_ac}. Détermination des mécanismes contribuant à l'émission sonoluminescente [SBSL (Single Bubble Sonoluminescence versus MBSL (Multibubble Sonoluminescence)].
 
 <hr>
+
 **Exécution:** 
 ```julia
 include("GT_CP_CH_v1.0.jl")  #chargement des fichiers
