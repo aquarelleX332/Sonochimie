@@ -13,16 +13,16 @@ res = run_GT(n_cyc = 2)      #exécution
 
 **Création des figures:**
 ```julia
-pgf_R_cycle(res); pgf_R_collapse(res)\
-pgf_T_cycle(res); pgf_T_collapse(res)\
-pgf_P_cycle(res); pgf_P_collapse(res)\
-pgf_N_cycle(res) # N(H2O-t) sur 1 cycle\
-pgf_especes_collapse(res) # H, O, OH, etc\
-pgf_T_profils_3D(res) # profil spatial de T\
-pgf_esp_profils(res, espece = :H2O)\
-pgf_esp_profils_3D(res, espece = :H2O)\
-pgf_esp_profils(res, espece = :OH)\
-pgf_esp_profils_3D(res, espece = :OH)\
+pgf_R_cycle(res); pgf_R_collapse(res)
+pgf_T_cycle(res); pgf_T_collapse(res)
+pgf_P_cycle(res); pgf_P_collapse(res)
+pgf_N_cycle(res) # N(H2O-t) sur 1 cycle
+pgf_especes_collapse(res)    # H, O, OH, etc.
+pgf_T_profils_3D(res) # profil spatial de T
+pgf_esp_profils(res, espece = :H2O)
+pgf_esp_profils_3D(res, espece = :H2O)
+pgf_esp_profils(res, espece = :OH)
+pgf_esp_profils_3D(res, espece = :OH)
 
 ```
 
