@@ -2,15 +2,13 @@
 Calcul de la production d'espèces H(•), O(•), OH(•), HOO(•), H202, dans le cas d'une bulle d'Ar en lévitation dans de l'eau dans un champ acoustique résonant (fréquence: 26.5 kHZ, P_ac: 1.22 bar). Utilisation de l'équation de Gilmore (M < 1) + Tait  + transferts de masse et de chaleur + chimie de combustion (U. Maas, J. Warnatz, Ignition Processes in Hydrogen-Oxygen Mixtures, Combust. Flame 74, 53-69, 1988.). Étude du cas III de B. D. Storey and A. J. Szeri, Water vapour, sonoluminescence and sonochemistry, Proc. of The Royal Soc. London A, 456, pp. 1685-1709, 2000.\
 Travail en cours: exploration de l'espace {R_0, P_ac}. Détermination des mécanismes contribuant à l'émission sonoluminescente [SBSL (Single Bubble Sonoluminescence versus MBSL (Multibubble Sonoluminescence)].
 
+<hr>
 **Exécution:** 
-```
+```julia
 include("GT_CP_CH_v1.0.jl")  #chargement des fichiers
 res = run_GT(n_cyc = 2)  #exécution
 ```
-
 <hr>
-
-
 
 **Création des figures:**
 ```julia
@@ -27,7 +25,10 @@ pgf_esp_profils_3D(res, espece = :OH)\
 
 ```
 
-<hr>**Figure pour toutes les espèces:**  
+<hr>
+
+ **Figurepour toutes les espèces:**
 ```julia
  pgf_especes_collapse(res, especes = [1,2,4,3,5,6,7,8])
- ```
+ 
+```
