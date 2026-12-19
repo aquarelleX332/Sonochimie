@@ -1,2 +1,2 @@
 # Sonochimie_bulle_unique
-Gilmore + Tait  + transferts de masse et de chaleur + chimie 
+Calcul de la production d'espèces H(•), O(•), OH(•), HOO(•), H202, dans le cas d'une bulle d'Ar en lévitation dans de l'eau dans un champ acoustique résonant (fréquence: 26.5 kHZ, P_ac: 1.22 bar). Utilisation de l'équation de Gilmore (M < 1) + Tait  + transferts de masse et de chaleur + chimie de combustion (U. Maas, J. Warnatz, Ignition Processes in Hydrogen-Oxygen Mixtures, Combust. Flame 74, 53-69, 1988.).
