@@ -1,6 +1,6 @@
 # Sonochimie de bulle unique
 Calcul de la production d'espèces H(•), O(•), OH(•), HOO(•), H202, dans le cas d'une bulle d'Ar en lévitation dans de l'eau dans un champ acoustique résonant (fréquence: 26.5 kHZ, P_ac: 1.22 bar). Utilisation de l'équation de Gilmore (M < 1) + Tait  + transferts de masse et de chaleur + chimie de combustion (U. Maas, J. Warnatz, Ignition Processes in Hydrogen-Oxygen Mixtures, Combust. Flame 74, 53-69, 1988.). Étude du cas III de "[B. D. Storey and A. J. Szeri, Water vapour, sonoluminescence and sonochemistry, Proc. of The Royal Soc. London A, 456, pp. 1685-1709, 2000](https://faculty.olin.edu/bstorey/pubs/prsa2000.pdf)".\
-Travail en cours: exploration de l'espace {R<sub>0</sub>}, $P_{ac}$}. Détermination des mécanismes contribuant à l'émission sonoluminescente [SBSL (Single Bubble Sonoluminescence versus MBSL (Multibubble Sonoluminescence)].
+Travail en cours: exploration de l'espace {R<sub>0</sub>}, P<sub>ac</sub>}. Détermination des mécanismes contribuant à l'émission sonoluminescente [SBSL (Single Bubble Sonoluminescence versus MBSL (Multibubble Sonoluminescence)].
 
 <hr>
 
