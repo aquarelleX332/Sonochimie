@@ -4,13 +4,14 @@ Travail en cours: exploration de l'espace {R_0, P_ac}. Détermination des mécan
 
 <hr>
 **## dans le REPL Julia**
-
+```
 include("GT_CP_CH_v1.0.jl")  #chargement des fichiers\
 res = run_GT(n_cyc = 2)  #exécution
+```
 
 <hr>
 **## création des figures**
-
+```
 pgf_R_cycle(res); pgf_R_collapse(res)\
 pgf_T_cycle(res); pgf_T_collapse(res)\
 pgf_P_cycle(res); pgf_P_collapse(res)\
@@ -21,9 +22,10 @@ pgf_esp_profils(res, espece = :H2O)\
 pgf_esp_profils_3D(res, espece = :H2O)\
 pgf_esp_profils(res, espece = :OH)\
 pgf_esp_profils_3D(res, espece = :OH)\
+```
 
 <hr>
 **## pour obtenir la contribution de toutes les espèces**
-
+```
  pgf_especes_collapse(res, especes = [1,2,4,3,5,6,7,8])
-
+```
