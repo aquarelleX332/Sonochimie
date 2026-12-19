@@ -1,2 +1,2 @@
 # Sonoluminescence
-Gilmore + Tait  + transfert de masse et de chaleur + chimie 
+Gilmore + Tait  + transferts de masse et de chaleur + chimie 
