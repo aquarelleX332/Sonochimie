@@ -7,7 +7,7 @@ Travail en cours: exploration de l'espace {R<sub>0</sub>, P<sub>ac</sub>}. Déte
 **Exécution dans le REPL:** 
 ```julia
 include("GT_CP_CH_v1.0.jl")  #chargement des fichiers
-res = run_GT(n_cyc = 2)  #exécution
+res = run_GT(n_cyc = 2)      #exécution
 ```
 <hr>
 
