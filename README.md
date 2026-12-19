@@ -28,7 +28,7 @@ pgf_esp_profils_3D(res, espece = :OH)\
 
 <hr>
 
- **Figurepour toutes les espèces:**
+ **Figure pour HOO(•) et H202:**
 ```julia
  pgf_especes_collapse(res, especes = [1,2,4,3,5,6,7,8])
  
