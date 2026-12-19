@@ -2,24 +2,20 @@
 Calcul de la production d'espèces H(•), O(•), OH(•), HOO(•), H202, dans le cas d'une bulle d'Ar en lévitation dans de l'eau dans un champ acoustique résonant (fréquence: 26.5 kHZ, P_ac: 1.22 bar). Utilisation de l'équation de Gilmore (M < 1) + Tait  + transferts de masse et de chaleur + chimie de combustion (U. Maas, J. Warnatz, Ignition Processes in Hydrogen-Oxygen Mixtures, Combust. Flame 74, 53-69, 1988.). Étude du cas III de B. D. Storey and A. J. Szeri, Water vapour, sonoluminescence and sonochemistry, Proc. of The Royal Soc. London A, 456, pp. 1685-1709, 2000.\
 Travail en cours: exploration de l'espace {R_0, P_ac}. Détermination des mécanismes contribuant à l'émission sonoluminescente [SBSL (Single Bubble Sonoluminescence versus MBSL (Multibubble Sonoluminescence)].
 
-
+**Exécution:** 
 ```
 include("GT_CP_CH_v1.0.jl")  #chargement des fichiers
 res = run_GT(n_cyc = 2)  #exécution
 ```
 
 <hr>
-**## pour obtenir la contribution de toutes les espèces**
+**Obtention de la contribution de toutes les espèces**
 ```
  pgf_especes_collapse(res, especes = [1,2,4,3,5,6,7,8])
 
- « Think Julia -- Comment penser comme un informaticien » est la traduction française du livre "[ThinkJulia -- How to Think Like a Computer scientist](https://benlauwens.github.io/ThinkJulia.jl/latest/book.html)" de Ben Lauwens et Allen B. Downey (publié en 2018). Il s'agit d'un livre d'introduction au langage Julia.  
-La version PDF (format B5, recto-verso) peut être téléchargée en cliquant sur ce [lien](https://github.com/aquarelleX332/ThinkJuliaFR.jl/blob/master/book/Think_Julia_FR.pdf).  
-Le code source LYX peut être téléchargé en cliquant sur le bouton *download* de ce [lien](https://github.com/aquarelleX332/ThinkJuliaFR.jl/blob/master/src/Think_Julia_FR.lyx).
-
 <hr>
 
-**Exécution:**  
+ 
 Dans le REPL:  
 `]`  
 `add https://github.com/aquarelleX332/ThinkJuliaFR.jl`  
@@ -52,10 +48,5 @@ pgf_esp_profils_3D(res, espece = :OH)\
 
 <hr>
 
-
-**Autres traductions / other translations:**  
-[Version espagnole](https://introajulia.org) par Pamela Alejandra Bustamante Faúndez.  
-[Version portugaise](https://juliaintro.github.io/JuliaIntroBR.jl/index.html) par Abel Soares Siqueira, Gustavo Sarturi, João Okimoto et Kally Chung.  
-Coordination des traductions: [Christian Peel](https://github.com/christianpeel?tab=repositories).
 
 ```
