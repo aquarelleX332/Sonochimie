@@ -1,0 +1,7 @@
+*.jls
+*.log
+log_Pac_*.txt
+reglages_*.txt
+*.png
+grille*/
+scan_*/
