@@ -1,26 +1,26 @@
 # Sonochimie_bulle_unique
-Calcul de la production d'espèces H(•), O(•), OH(•), HOO(•), H202, dans le cas d'une bulle d'Ar en lévitation dans de l'eau dans un champ acoustique résonant (fréquence: 26.5 kHZ, P_ac: 1.22 bar). Utilisation de l'équation de Gilmore (M < 1) + Tait  + transferts de masse et de chaleur + chimie de combustion (U. Maas, J. Warnatz, Ignition Processes in Hydrogen-Oxygen Mixtures, Combust. Flame 74, 53-69, 1988.). Étude du cas III de B. D. Storey and A. J. Szeri, Water vapour, sonoluminescence and sonochemistry, Proc. of The Royal Soc. London A, 456, pp. 1685-1709, 2000.
-Travail en cours: exploration de l'espace {R_0, P_ac}. Détermination des mécanismes contribuant à l'émission sonoluminescente [SBSL (Single Bubble Sonoluminescence versus MBSL (Multibubble Sonoluminescence)].
+Calcul de la production d'espèces H(•), O(•), OH(•), HOO(•), H202, dans le cas d'une bulle d'Ar en lévitation dans de l'eau dans un champ acoustique résonant (fréquence: 26.5 kHZ, P_ac: 1.22 bar). Utilisation de l'équation de Gilmore (M < 1) + Tait  + transferts de masse et de chaleur + chimie de combustion (U. Maas, J. Warnatz, Ignition Processes in Hydrogen-Oxygen Mixtures, Combust. Flame 74, 53-69, 1988.). Étude du cas III de B. D. Storey and A. J. Szeri, Water vapour, sonoluminescence and sonochemistry, Proc. of The Royal Soc. London A, 456, pp. 1685-1709, 2000.\
+Travail en cours: exploration de l'espace {R_0, P_ac}. Détermination des mécanismes contribuant à l'émission sonoluminescente [SBSL (Single Bubble Sonoluminescence versus MBSL (Multibubble Sonoluminescence)].\
 
-# dans le REPL Julia
+## dans le REPL Julia
 
-include("GT_CP_CH_v1.0.jl")  #chargement des fichiers
+include("GT_CP_CH_v1.0.jl")  #chargement des fichiers\
 res = run_GT(n_cyc = 2)  #exécution
 
-# création des figures
+## création des figures
 
-pgf_R_cycle(res); pgf_R_collapse(res)
-pgf_T_cycle(res); pgf_T_collapse(res)
-pgf_P_cycle(res); pgf_P_collapse(res)
-pgf_N_cycle(res) # N(H2O-t) sur 1 cycle
-pgf_especes_collapse(res) # H, O, OH, etc
-pgf_T_profils_3D(res) # profil spatial de T
-pgf_esp_profils(res, espece = :H2O)
-pgf_esp_profils_3D(res, espece = :H2O)
-pgf_esp_profils(res, espece = :OH)
-pgf_esp_profils_3D(res, espece = :OH)
+pgf_R_cycle(res); pgf_R_collapse(res)\
+pgf_T_cycle(res); pgf_T_collapse(res)\
+pgf_P_cycle(res); pgf_P_collapse(res)\
+pgf_N_cycle(res) # N(H2O-t) sur 1 cycle\
+pgf_especes_collapse(res) # H, O, OH, etc\
+pgf_T_profils_3D(res) # profil spatial de T\
+pgf_esp_profils(res, espece = :H2O)\
+pgf_esp_profils_3D(res, espece = :H2O)\
+pgf_esp_profils(res, espece = :OH)\
+pgf_esp_profils_3D(res, espece = :OH)\
 
-# pour obtenir la contribution de toutes les espèces
+## pour obtenir la contribution de toutes les espèces
 
  pgf_especes_collapse(res, especes = [1,2,4,3,5,6,7,8])
 
